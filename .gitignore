@@ -15,6 +15,9 @@ yarn-error.log*
 .env.local
 .env.*.local
 
+# Allow the template file to be tracked and push
+!.env.example
+
 # OS files
 .DS_Store
 Thumbs.db
